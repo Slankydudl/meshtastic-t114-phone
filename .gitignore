@@ -1,0 +1,14 @@
+# KiCad backup and local files
+*.bak
+*.kicad_prl
+*-bak
+*-cache.lib
+.history
+
+# Auto-save files
+_autosave-*
+*.erc
+*.drc
+
+# Output directories
+#/production/
